@@ -140,7 +140,7 @@ module.exports = class Product {
                         if (err) {
                             return callback(err,null);
                         }
-                        console.log("Product is Deleted Successfully");
+                        console.log("Product Deleted Successfully");
 
                         callback(null, deleteProduct)
                     }
