@@ -56,7 +56,7 @@ exports.editPage=(req,res)=>{
 }
 
 exports.posteditPage=(req,res)=>{
-    console.log("recieved data",req.body);
+    // console.log("recieved data",req.body);
     const productId = req.body.product_id;
     const productData = {
         product_name: req.body.product_title,
@@ -69,7 +69,7 @@ exports.posteditPage=(req,res)=>{
             res.write("<p>Something went wrong</p>")
             res.end();
         }
-        console.log("Product Updated",updatedProduct);
+        // console.log("Product Updated",updatedProduct);
         res.redirect('/viewpage')
     });
 }
@@ -80,7 +80,7 @@ exports.deletePage=(req,res)=>{
             res.write("<p>Something went wrong</p>")
             res.end();
         }
-        console.log("Product Deleted:", deletedProduct);
+        // console.log("Product Deleted:", deletedProduct);
         res.redirect('/viewpage');
     });
 }

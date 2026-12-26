@@ -19,7 +19,7 @@ module.exports = class Product {
                 if (!err) {
                     productData = JSON.parse(fileContent);
                 }
-                console.log("Data to be added:", this);
+                // console.log("Data to be added:", this);
                 //Add new data to existing file
                 productData.push(this);
                 fs.writeFile(fileLocation, JSON.stringify(productData), (err) => {
@@ -91,10 +91,10 @@ module.exports = class Product {
                     return callback(null, false)
                 }
                 let newValue = {...productArray[index],...updatedData}
-                console.log("old", productArray[index], "new", updatedData);
+                // console.log("old", productArray[index], "new", updatedData);
 
                 productArray.splice(index, 1, newValue);
-                console.log("new product array", productArray);
+                // console.log("new product array", productArray);
                 //writefile in json
                 fs.writeFile(fileLocation, JSON.stringify(productArray),
                     (err) => {
@@ -133,7 +133,7 @@ module.exports = class Product {
 
                 const deleteingProduct= productArray.splice(index, 1);
                 const deleteProduct= deleteingProduct[0];
-                console.log("new product array", productArray);
+                // console.log("new product array", productArray);
                 //writefile in json
                 fs.writeFile(fileLocation, JSON.stringify(productArray),
                     (err) => {
